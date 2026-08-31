@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kamera Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #555;
+      --accent: #b45309;
+      --rule: #e5e5e5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #131118;
+        --fg: #ece9f1;
+        --muted: #a49fae;
+        --accent: #fbbf24;
+        --rule: #2b2733;
+      }
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      padding: 3rem 1.25rem 5rem;
+    }
+    main { max-width: 44rem; margin: 0 auto; }
+    h1 { font-size: 2rem; line-height: 1.2; margin-bottom: .35rem; }
+    .meta { color: var(--muted); font-size: .95rem; margin-bottom: 2.25rem; }
+    h2 {
+      font-size: 1.25rem;
+      margin: 2.25rem 0 .6rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--rule);
+    }
+    p { margin-bottom: 1rem; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Kamera Support</h1>
+  <p class="meta">Help for the Kamera night and low-light camera app for iPhone.</p>
+
+  <h2>Contact</h2>
+  <p>Questions, problems, or feature requests: email
+  <a href="mailto:engr.kamalnasir@gmail.com">engr.kamalnasir@gmail.com</a>.
+  Include your iPhone model and iOS version if you are reporting a problem;
+  most issues get a reply within a couple of days.</p>
+
+  <h2>Common questions</h2>
+  <p><strong>Why is the preview dark or slow in a very dark room?</strong>
+  In genuinely low light, Kamera holds the shutter open longer to gather more
+  light, which can lower the preview frame rate. Hold steady, or pick a
+  lighter Daybreak strength.</p>
+
+  <p><strong>Why does the LiDAR lens say my iPhone is not supported?</strong>
+  The LiDAR lens reads the LiDAR scanner, which only Pro model iPhones carry.
+  Every other lens works on every supported iPhone.</p>
+
+  <p><strong>Does Guard Mode work in the background?</strong>
+  No. iOS stops the camera the moment an app leaves the foreground, so Kamera
+  has to stay open with the screen on. Stealth mode dims the screen to
+  near-black while a watch runs.</p>
+
+  <p><strong>How do I manage or cancel my subscription?</strong>
+  Subscriptions are handled by the App Store: open Settings on your iPhone,
+  tap your name, then Subscriptions. Purchases can be restored from Kamera's
+  Settings at any time.</p>
+
+  <h2>Privacy</h2>
+  <p>Kamera has no servers and no accounts, and everything it does happens on
+  your iPhone. The full policy is at
+  <a href="index.html">the privacy policy page</a>.</p>
+</main>
+</body>
+</html>
