@@ -55,7 +55,7 @@
 <body>
 <main>
   <h1>Kamera Privacy Policy</h1>
-  <p class="meta">Effective date: November 23, 2026 (version 2.1 and later)</p>
+  <p class="meta">Effective date: December 3, 2026 (version 2.2 and later)</p>
 
   <p>Kamera is a low-light and night-vision camera app for iPhone. This policy
   explains what information the app can access, how it is used, and what happens
@@ -65,7 +65,8 @@
     <p><strong>Kamera never collects your photos, videos, location or anything
     that identifies you.</strong> Everything the camera does (image enhancement,
     video recording, photo processing) happens entirely on your device, and
-    everything it keeps stays on your device. There are no user accounts, no
+    everything it keeps stays on your device and in the iPhone backup you make
+    of it. There are no user accounts, no
     advertising and no tracking. From version 2.1 the app sends anonymous usage
     counts, described below, which you can turn off in Settings.</p>
   </div>
@@ -73,20 +74,26 @@
   <h2>Camera</h2>
   <p>Kamera uses your device's camera to show a real-time enhanced low-light
   preview and to capture photos and videos. Camera frames are processed on your
-  device and are never sent anywhere. Photos and videos you capture are saved
-  only where you choose: your photo library.</p>
+  device and are never sent anywhere. Photos and videos you capture are saved to
+  your photo library or, if you set up the Vault, to the Vault. So that you can
+  look at your latest shots, Kamera keeps smaller copies of shots saved to your
+  photo library inside the app, on your device. You can delete them there, and
+  deleting the app deletes them.</p>
 
   <h2>Microphone</h2>
-  <p>Microphone access is used solely to record audio when you record a video.
-  Audio is stored only inside the videos you capture and is never transmitted
-  or analyzed.</p>
+  <p>Microphone access is used to record the sound of your videos and of Guard
+  Mode clips. If you turn on Listen for Sound in Guard Mode, Kamera also measures
+  on your device how loud the room is, to notice a sound; that measurement is
+  not recorded. Sound is kept only inside your own videos and clips and is never
+  transmitted.</p>
 
   <h2>Photo Library</h2>
   <p>Kamera requests <strong>add-only</strong> access to your photo library, which
   allows the app to save your captures without being able to read, browse, or
-  view your existing photos. The Photo Rescue feature uses Apple's system photo
-  picker: you explicitly choose the photos to enhance, the app receives only
-  those photos, and all processing happens on your device.</p>
+  view your existing photos. Photo Rescue, Video Rescue and importing into the
+  Vault use Apple's system photo picker: you explicitly choose the photos and
+  videos, the app receives only those, and all processing happens on your
+  device. The originals in your photo library are not changed or deleted.</p>
 
   <h2>Location</h2>
   <p>Kamera uses iOS location services for three on-device features, and for
@@ -103,15 +110,30 @@
   <p><strong>Store Location (off by default).</strong> If you turn on Store
   Location in Settings, Kamera writes the place each photo was taken into
   that photo file's standard EXIF metadata, the same way the built-in Camera
-  app can. The position lives only inside your own photo file in your photo
-  library: it is not kept anywhere else and not sent anywhere. Be aware that
+  app can. The position lives only inside your own photo file, in your photo
+  library or in the Vault: it is not kept anywhere else and not sent anywhere. Be aware that
   a photo you share carries its metadata with it. Leave the setting off and
   your photos contain no location at all.</p>
 
   <h2>Guard Mode</h2>
   <p>Guard Mode's motion-event thumbnails are stored privately inside the app's
-  own storage on your device, not in your photo library. They never leave your
-  device, and deleting the app deletes them.</p>
+  own storage on your device, not in your photo library. They are never sent to
+  us or anyone else, and deleting the app deletes them. While new shots are set
+  to go into the Vault, Guard Mode's pictures and clips go there instead.</p>
+
+  <h2>Vault</h2>
+  <p>The Vault is part of Kamera Pro, from version 2.2. If you set it up, the
+  photos and videos you keep in it are encrypted on your device with Apple's
+  cryptography. They open with your PIN or pattern on that iPhone, or with your
+  12 recovery words. They are not sent to us or to anyone else; there is no
+  server and no account.</p>
+  <p>The encrypted files are part of your own iPhone backup unless you turn that
+  off inside the Vault. We do not have your PIN, your pattern or your 12 words,
+  and we cannot open or recover the content without them. Deleting the app
+  deletes the Vault on that iPhone.</p>
+  <p>The anonymous usage counts below may say that the Vault was opened, set up or
+  used to import or share, never what is in it, how many items it holds or what
+  an album is called.</p>
 
   <h2>Anonymous Usage Counts</h2>
   <p>From version 2.1, Kamera sends anonymous usage counts to TelemetryDeck, a
